@@ -237,7 +237,7 @@ body.is-leaving .page-transition {
 }
 
 .layer-poe {
-  z-index: 2;
+  z-index: 6;
   --layer-scale: 1.08;
   filter: brightness(1.12) contrast(1.08);
 }
