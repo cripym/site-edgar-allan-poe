@@ -1,0 +1,16 @@
+# System files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor folders
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Local runtime/dependency folders
+node_modules/
